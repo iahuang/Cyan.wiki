@@ -11,4 +11,4 @@ Haha get bamboozled; I have no examples because the syntax and formatting are no
 print("Hello World!")
 ```
 
-Fascinating
+(unlike, of course, literally every other language)
