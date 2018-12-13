@@ -1,4 +1,4 @@
-Cyan is technically a _transpiled_ language, as it translates Cyan source directly into C++ source before finally compiling to machine code.
+Cyan is technically a _transpiled_ language, as it translates Cyan source directly into C++ source before finally compiling to machine code. Cyan is dynamically typed, and behind the scenes, everything is an object (as in there are no true primitives). There is little notion of type; properties and methods can be added to any variable at runtime, with no effect on the other variables of the same "type" with which they were initialized.
 
 # Cyan Automatic Memory Management
 
